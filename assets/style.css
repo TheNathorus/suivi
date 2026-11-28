@@ -168,6 +168,7 @@ td .statut,.f-meta .statut,.cmpt .statut{box-shadow:none;border:1px solid var(--
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:7px;font-size:.8rem;font-weight:500;line-height:1.35}
 .chip .sym{font-weight:700;font-size:.75rem}
+.vis-t{margin:14px 0 6px;font-size:.8rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .chip.ok{background:var(--ok-bg);color:var(--ok)}.chip.chk{background:var(--chk-bg);color:var(--chk)}.chip.no{background:var(--no-bg);color:var(--no)}
 .dpe{display:inline-block;padding:2px 9px 2px 8px;border-radius:5px 12px 12px 5px;font-size:.78rem;font-weight:700;color:#10231c;white-space:nowrap}
 .dpe-A{background:#00a06d;color:#fff}.dpe-B{background:#50b053}.dpe-C{background:#a5cc74}.dpe-D{background:#f4e70f}.dpe-E{background:#f0b50f}.dpe-F{background:#eb8235}.dpe-G{background:#d7221f;color:#fff}

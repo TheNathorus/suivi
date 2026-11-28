@@ -488,7 +488,8 @@ function fiche(n) {
         '<section><h3>L’essentiel</h3><dl class="facts">' + facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('') + '</dl>' +
         '<div class="dperow"><span>Classe énergie</span>' + dpeScale(h.dpe) + '</div>' +
         '<p class="f-notes">' + esc(h.notes) + '</p></section>' +
-        '<section><h3>Nos critères sur ce bien</h3>' + chips(h, KEYS) + '</section>' +
+        '<section><h3>Nos critères sur ce bien</h3>' + chips(h, KEYS) +
+          (h.visite && h.visite.length ? '<h4 class="vis-t">Constaté en visite</h4><ul class="chips">' + h.visite.map((v) => '<li>' + chip(v[0], v[1]) + '</li>').join('') + '</ul>' : '') + '</section>' +
         '<section><div class="sec-head"><h3>Questions à poser</h3><button type="button" class="btn small" data-copyq="' + n + '">Copier</button></div><ol class="qlist">' + h.q.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ol>' +
         '<p class="note">Les <a href="#questions" data-close-go>questions communes à tous les biens</a> s’ajoutent à celles-ci.</p></section>' +
         suggestBloc(h) +

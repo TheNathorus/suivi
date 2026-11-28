@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-21",
+ "maj": "2026-11-28",
  "contact": {
   "email": "n.becheroy@gmail.com",
   "tel": ""
@@ -49,9 +49,9 @@
   },
   "8": {
    "visible": true,
-   "statut": "visite",
-   "maj": "2026-11-20",
-   "note": "Visite samedi 28/11 à 11 h 30. Agent contacté le 18/11."
+   "statut": "ecarte",
+   "maj": "2026-11-28",
+   "note": "Écarté après visite (28/11) : il manque une salle de bain et une arrière-cuisine."
   },
   "9": {
    "visible": true,
@@ -124,9 +124,9 @@
   },
   "20": {
    "visible": true,
-   "statut": "visite",
-   "maj": "2026-11-20",
-   "note": "Visite vendredi 27/11 à 14 h 30. Prix ferme selon l'agent. Taxe foncière 2 109 €. 3 clims, tout-à-l'égout."
+   "statut": "vu",
+   "maj": "2026-11-28",
+   "note": "Visitée le 27/11. Prix ferme selon l'agent. Taxe foncière 2 109 €. 3 clims, tout-à-l'égout."
   },
   "21": {
    "visible": true,
@@ -136,21 +136,21 @@
   },
   "22": {
    "visible": true,
-   "statut": "visite",
-   "maj": "2026-11-20",
-   "note": "Visite vendredi 27/11 à 16 h. Entièrement climatisée, tout-à-l'égout (agent, 18/11)."
+   "statut": "ecarte",
+   "maj": "2026-11-28",
+   "note": "Écarté après visite (27/11) : maison en bord de route, trop de bruit."
   },
   "23": {
    "visible": true,
-   "statut": "visite",
-   "maj": "2026-11-20",
-   "note": "Visite samedi 28/11 à 10 h. Taxe foncière 2 841 €, clim gainable, tout-à-l'égout. Bruit de l'autoroute à vérifier sur place."
+   "statut": "vu",
+   "maj": "2026-11-28",
+   "note": "Visitée le 28/11. Intérieur en très bon état ; extérieur à aménager et piscine à sécuriser. Taxe foncière 2 841 €, clim gainable, tout-à-l'égout."
   },
   "24": {
    "visible": true,
-   "statut": "visite",
-   "maj": "2026-11-21",
-   "note": "Visite proposée samedi 28/11 l'après-midi, créneau à confirmer par l'agent. Suite indépendante déclarée selon l'agent, sans cuisine."
+   "statut": "ecarte",
+   "maj": "2026-11-28",
+   "note": "Écarté après visite : pas de suite parentale dans la maison. Suite indépendante déclarée selon l'agent, sans cuisine."
   }
  },
  "suggestions": {
