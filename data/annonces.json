@@ -42,11 +42,16 @@
      "d": "2026-11-13",
      "s": "disponible",
      "p": 415000
+    },
+    {
+     "d": "2026-11-16",
+     "s": "indisponible",
+     "p": 415000
     }
    ],
-   "depuis": "2026-11-13",
+   "depuis": "2026-11-16",
    "prix": 415000,
-   "statut": "disponible"
+   "statut": "indisponible"
   },
   "5": {
    "hist": [
@@ -102,11 +107,19 @@
      "d": "2026-11-13",
      "s": "disponible",
      "p": 395000
+    },
+    {
+     "d": "2026-12-04",
+     "s": "prix",
+     "p": 340000,
+     "a": 395000
     }
    ],
-   "depuis": "2026-11-13",
-   "prix": 395000,
-   "statut": "disponible"
+   "depuis": "2026-12-04",
+   "prix": 340000,
+   "statut": "prix",
+   "ancien": 395000,
+   "prix_date": "2026-12-04"
   },
   "10": {
    "hist": [
@@ -138,11 +151,16 @@
      "d": "2026-11-13",
      "s": "disponible",
      "p": 310000
+    },
+    {
+     "d": "2026-12-04",
+     "s": "compromis",
+     "p": 310000
     }
    ],
-   "depuis": "2026-11-13",
+   "depuis": "2026-12-04",
    "prix": 310000,
-   "statut": "disponible"
+   "statut": "compromis"
   },
   "13": {
    "hist": [
@@ -162,11 +180,16 @@
      "d": "2026-11-13",
      "s": "disponible",
      "p": 390000
+    },
+    {
+     "d": "2026-11-25",
+     "s": "indisponible",
+     "p": 390000
     }
    ],
-   "depuis": "2026-11-13",
+   "depuis": "2026-11-25",
    "prix": 390000,
-   "statut": "disponible"
+   "statut": "indisponible"
   },
   "15": {
    "hist": [
@@ -255,6 +278,42 @@
    ],
    "depuis": "2026-11-15",
    "prix": 379000,
+   "statut": "disponible"
+  },
+  "22": {
+   "hist": [
+    {
+     "d": "2026-12-04",
+     "s": "disponible",
+     "p": 360000
+    }
+   ],
+   "depuis": "2026-12-04",
+   "prix": 360000,
+   "statut": "disponible"
+  },
+  "23": {
+   "hist": [
+    {
+     "d": "2026-12-04",
+     "s": "disponible",
+     "p": 409500
+    }
+   ],
+   "depuis": "2026-12-04",
+   "prix": 409500,
+   "statut": "disponible"
+  },
+  "24": {
+   "hist": [
+    {
+     "d": "2026-12-04",
+     "s": "disponible",
+     "p": 429000
+    }
+   ],
+   "depuis": "2026-12-04",
+   "prix": 429000,
    "statut": "disponible"
   }
  }

@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-12-04",
  "contact": {
   "email": "n.becheroy@gmail.com",
   "tel": ""
@@ -27,7 +27,8 @@
    "visible": true,
    "statut": "plusdispo",
    "maj": "2026-11-20",
-   "note": "Supprimé sur le site Bien ici"
+   "note": "Supprimé sur le site Bien ici",
+   "vu": "indisponible"
   },
   "5": {
    "visible": true,
@@ -56,8 +57,10 @@
   "9": {
    "visible": true,
    "statut": "etude",
-   "maj": "2026-11-10",
-   "note": ""
+   "maj": "2026-12-04",
+   "note": "",
+   "prix": 340000,
+   "vu_prix": 340000
   },
   "10": {
    "visible": true,
@@ -73,9 +76,12 @@
   },
   "12": {
    "visible": true,
-   "statut": "ecarte",
-   "maj": "2026-11-14",
-   "note": "Zone à risque d'après Yoann. Voisinage et quartier sensible."
+   "statut": "compromis",
+   "maj": "2026-12-04",
+   "note": "Zone à risque d'après Yoann. Voisinage et quartier sensible.",
+   "avant": "ecarte",
+   "auto": true,
+   "vu": "compromis"
   },
   "13": {
    "visible": true,
@@ -85,9 +91,12 @@
   },
   "14": {
    "visible": true,
-   "statut": "ecarte",
-   "maj": "2026-11-20",
-   "note": "Offre acceptée (agent, 20/11) : plus disponible."
+   "statut": "plusdispo",
+   "maj": "2026-12-04",
+   "note": "Offre acceptée (agent, 20/11) : plus disponible.",
+   "avant": "ecarte",
+   "auto": true,
+   "vu": "indisponible"
   },
   "15": {
    "visible": true,
